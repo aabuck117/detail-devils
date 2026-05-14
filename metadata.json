@@ -1,0 +1,6 @@
+{
+  "name": "Detail Devils",
+  "description": "Premium mobile auto detailing landing page, built for high conversions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

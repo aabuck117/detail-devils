@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Deep red to ember color scheme */
+  --color-brand-red: #dc2626; 
+  --color-brand-orange: #ea580c; 
+  --color-brand-crimson: #991b1b;
+  --color-background-dark: #020000;
+}
+
+body {
+  @apply bg-[#020000] text-zinc-50 antialiased overflow-x-hidden;
+}
+
+::selection {
+  @apply bg-brand-red/30 text-white;
+}
+
+.text-gradient {
+  @apply bg-gradient-to-br from-white via-white to-white/40 text-transparent bg-clip-text;
+}
+
+.text-gradient-red {
+  @apply bg-gradient-to-r from-brand-red via-brand-orange to-brand-red bg-[length:200%_100%] text-transparent bg-clip-text;
+}
+
+.bg-gradient-brand {
+  @apply bg-gradient-to-r from-brand-red to-brand-crimson;
+}
+
+.glass-card {
+  @apply bg-black/40 backdrop-blur-xl border border-white/[0.03] shadow-2xl;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+  color: transparent;
+}
+
+.text-stroke-red {
+  -webkit-text-stroke: 1px rgba(220, 38, 38, 0.3);
+  color: transparent;
+}
+
+@keyframes slide {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-slide {
+  animation: slide 30s linear infinite;
+}
+
+.hairline-grid {
+  background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 100px 100px;
+}
